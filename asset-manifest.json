@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.15031b72.css",
+    "main.js": "/static/js/main.eb539d4a.js",
+    "static/media/coin.png": "/static/media/coin.7afa6a4f4c735f1fd7d0.png",
+    "static/media/background.jpg": "/static/media/background.73995a24498d1da5d499.jpg",
+    "index.html": "/index.html",
+    "main.15031b72.css.map": "/static/css/main.15031b72.css.map",
+    "main.eb539d4a.js.map": "/static/js/main.eb539d4a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.15031b72.css",
+    "static/js/main.eb539d4a.js"
+  ]
+}
